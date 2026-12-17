@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+private/
+vault/
+clients/
+*.brand.md
+!/.agents/skills/teza-brand/assets/template.brand.md
+*.pem
+*.sig
+*.key
+*.bin
+*.pdf
+*.zip
+.DS_Store
